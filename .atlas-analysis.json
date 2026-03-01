@@ -1,0 +1,112 @@
+{
+  "projectType": "saas",
+  "projectName": "DevPush",
+  "projectDescription": "An open-source and self-hostable platform to build and deploy any app from GitHub with zero-downtime updates.",
+  "theme": "aspen",
+  "primaryColor": "#3B82F6",
+  "lightColor": "#60A5FA",
+  "darkColor": "#2563EB",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "installation"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/git-deployments",
+              "features/multi-language",
+              "features/environments",
+              "features/monitoring",
+              "features/team-collaboration",
+              "features/custom-domains"
+            ]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "guides/create-github-app",
+              "guides/create-hetzner-server",
+              "guides/first-deployment",
+              "guides/environment-management",
+              "guides/custom-domains",
+              "guides/team-management",
+              "guides/viewing-logs"
+            ]
+          },
+          {
+            "group": "Self-Hosting",
+            "pages": [
+              "self-hosting/server-requirements",
+              "self-hosting/installation",
+              "self-hosting/configuration",
+              "self-hosting/environment-variables",
+              "self-hosting/ssl-certificates",
+              "self-hosting/updates",
+              "self-hosting/backup-restore",
+              "self-hosting/uninstall"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/local-setup",
+              "development/architecture",
+              "development/scripts",
+              "development/contributing"
+            ]
+          },
+          {
+            "group": "Runner Registry",
+            "pages": [
+              "registry/overview",
+              "registry/presets",
+              "registry/custom-runners"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Webhooks",
+            "pages": [
+              "api/webhooks/github"
+            ]
+          },
+          {
+            "group": "Internal API",
+            "pages": [
+              "api/overview",
+              "api/authentication"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Git-based deployments with zero-downtime rollouts",
+    "Multi-language support (Python, Node.js, PHP, and more)",
+    "Environment management with branch mapping",
+    "Real-time build and runtime logs",
+    "Team collaboration with role-based access control",
+    "Custom domains with automatic SSL certificates",
+    "Self-hosted and open source"
+  ],
+  "publicApiSurface": [
+    "POST /api/github/webhook - GitHub webhook handler",
+    "GET /api/events/project/{team_slug}/{project_name} - Project event stream",
+    "GET /api/events/deployment/{deployment_id} - Deployment event stream",
+    "GET /api/events/logs/{deployment_id} - Deployment logs stream"
+  ]
+}
